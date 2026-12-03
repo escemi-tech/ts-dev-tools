@@ -21,6 +21,9 @@ importers:
       '@commitlint/config-nx-scopes':
         specifier: ^21.3.0
         version: 21.3.0(nx@23.3.0)
+      '@hoverkraft/commitlint-config':
+        specifier: 0.0.2
+        version: 0.0.2
       '@types/node':
         specifier: ^26.6.12
         version: 26.6.12
@@ -220,6 +223,10 @@ packages:
     engines: {node: '>=22.12.0'}
     hasBin: true
 
+  '@commitlint/config-conventional@21.2.4':
+    resolution: {integrity: sha512-IRldtwgNmR0SySR7wizFbhRmq45lPt6H3XCNTMyVN7jrPLgi8JlTRR6Eg1HLWUQt9P1Lh3k6eY25ilDa47EE6w==}
+    engines: {node: '>=22.12.0'}
+
   '@commitlint/config-conventional@21.3.0':
     resolution: {integrity: sha512-jWTouDSbhDqlJyJCN3RW0v7nxhU28MsUb5Gsrp8An6W4Xqa3GkrvjMdRbnoVX7S8oVgHy12p8Pmq2r8PCPOQ7w==}
     engines: {node: '>=22.12.0'}
@@ -330,6 +337,10 @@ packages:
   '@gar/promise-retry@1.0.3':
     resolution: {integrity: sha512-GmzA9ckNokPypTg10pgpeHNQe7ph+iIKKmhKu3Ob9ANkswreCx7R3cKmY781K8QK3AqVL3xVh9A42JvIAbkkSA==}
     engines: {node: ^20.17.0 || >=22.9.0}
+
+  '@hoverkraft/commitlint-config@0.0.2':
+    resolution: {integrity: sha512-dMDBDpsdgu0CEO56vuT4jkQX+6trCGN4SbGXAHLd9mBzzdNtzaJtnEcAvvycdEgxyfSWTW5NAZVTvVaDOxZEpQ==}
+    engines: {node: '>=24.0.0'}
 
   '@inquirer/ansi@2.1.0':
     resolution: {integrity: sha512-63GU5AD9KhNbWM0jlhHoMJTEFck2upFOPxHlnCKf3xYTV3rjTUUQfodihmTnfYQzMLS29oy8lK/gA1eJgu4bhA==}
@@ -2769,6 +2780,11 @@ snapshots:
       - conventional-commits-parser
       - typescript
 
+  '@commitlint/config-conventional@21.2.4':
+    dependencies:
+      '@commitlint/types': 21.3.0
+      conventional-changelog-conventionalcommits: 10.4.1
+
   '@commitlint/config-conventional@21.3.0':
     dependencies:
       '@commitlint/types': 21.3.0
@@ -2894,6 +2910,10 @@ snapshots:
   '@exodus/bytes@1.16.0': {}
 
   '@gar/promise-retry@1.0.3': {}
+
+  '@hoverkraft/commitlint-config@0.0.2':
+    dependencies:
+      '@commitlint/config-conventional': 21.2.4
 
   '@inquirer/ansi@2.1.0': {}
 
