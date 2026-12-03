@@ -3,7 +3,6 @@ updates:
   - package-ecosystem: npm
     commit-message:
       prefix: build
-      include: scope
     open-pull-requests-limit: 20
     versioning-strategy: widen
     directory: "/"
@@ -47,7 +46,6 @@ updates:
   - package-ecosystem: github-actions
     commit-message:
       prefix: build
-      include: scope
     directory: "/"
     cooldown:
       default-days: 7
@@ -63,7 +61,6 @@ updates:
   - package-ecosystem: "devcontainers"
     commit-message:
       prefix: build
-      include: scope
     open-pull-requests-limit: 20
     directory: "/"
     cooldown:

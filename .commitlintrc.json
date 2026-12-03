@@ -1,5 +1,3 @@
 {
-  "extends": [
-    "@hoverkraft/commitlint-config"
-  ]
+  "extends": ["@hoverkraft/commitlint-config", "@commitlint/config-nx-scopes"]
 }

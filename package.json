@@ -26,6 +26,7 @@
   "devDependencies": {
     "@biomejs/biome": "^2.6.2",
     "@commitlint/cli": "^21.2.1",
+    "@commitlint/config-nx-scopes": "^21.2.0",
     "@hoverkraft/commitlint-config": "0.0.2",
     "@vitest/coverage-v8": "^5.0.1",
     "lerna": "^10.1.0",
