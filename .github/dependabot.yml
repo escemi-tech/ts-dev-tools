@@ -19,6 +19,7 @@ updates:
       npm-commitlint-dependencies:
         patterns:
           - "@commitlint/*"
+          - "@hoverkraft/commitlint-config"
       npm-typescript-dependencies:
         patterns:
           - "typescript"

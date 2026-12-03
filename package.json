@@ -6,7 +6,7 @@
   "author": "ESCEMI <contact@escemi.com>",
   "private": true,
   "engines": {
-    "node": "^22.13.0 || ^24.0.0 || ^26.0.0"
+    "node": "^24.0.0 || ^26.0.0"
   },
   "workspaces": [
     "packages/*"
@@ -27,15 +27,11 @@
     "@biomejs/biome": "^2.6.2",
     "@commitlint/cli": "^21.2.1",
     "@commitlint/config-nx-scopes": "^21.2.0",
+    "@hoverkraft/commitlint-config": "0.0.2",
     "@vitest/coverage-v8": "^5.0.1",
     "lerna": "^10.1.0",
     "rimraf": "^6.1.3",
     "typescript": "^6.0.3"
-  },
-  "commitlint": {
-    "extends": [
-      "@commitlint/config-nx-scopes"
-    ]
   },
   "lint-staged": {
     "*.{js,ts,tsx,mjs,cjs,json}": [
