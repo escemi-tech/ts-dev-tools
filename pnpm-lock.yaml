@@ -26,9 +26,9 @@ importers:
       '@commitlint/cli':
         specifier: ^21.2.1
         version: 21.2.4(conventional-commits-filter@6.0.1)(conventional-commits-parser@7.1.4)(typescript@6.0.3)
-      '@commitlint/config-nx-scopes':
-        specifier: ^21.2.0
-        version: 21.2.3(nx@23.3.0)
+      '@hoverkraft/commitlint-config':
+        specifier: 0.0.2
+        version: 0.0.2
       '@vitest/coverage-v8':
         specifier: ^5.0.1
         version: 5.1.1(vitest@5.1.1)
@@ -230,15 +230,6 @@ packages:
     resolution: {integrity: sha512-IRldtwgNmR0SySR7wizFbhRmq45lPt6H3XCNTMyVN7jrPLgi8JlTRR6Eg1HLWUQt9P1Lh3k6eY25ilDa47EE6w==}
     engines: {node: '>=22.12.0'}
 
-  '@commitlint/config-nx-scopes@21.2.3':
-    resolution: {integrity: sha512-rRZ1AplgWaFcEd0oaIi5tHC4Ogx911u5ZFc0CHdYV6XB8iagILG+6imqRfbgKzTh/uNGIznxkdm38gY95K9iGA==}
-    engines: {node: '>=22.12.0'}
-    peerDependencies:
-      nx: '>=14.0.0'
-    peerDependenciesMeta:
-      nx:
-        optional: true
-
   '@commitlint/config-validator@21.2.3':
     resolution: {integrity: sha512-JQ13v0GafSM4fBYX8UowSy++07Was20auq0NcTdnzSEq6/05Cq5GBUMIfKkqjzyBwC9sJFmPpKWgLLhH7cygkw==}
     engines: {node: '>=22.12.0'}
@@ -340,6 +331,10 @@ packages:
   '@gar/promise-retry@1.0.3':
     resolution: {integrity: sha512-GmzA9ckNokPypTg10pgpeHNQe7ph+iIKKmhKu3Ob9ANkswreCx7R3cKmY781K8QK3AqVL3xVh9A42JvIAbkkSA==}
     engines: {node: ^20.17.0 || >=22.9.0}
+
+  '@hoverkraft/commitlint-config@0.0.2':
+    resolution: {integrity: sha512-dMDBDpsdgu0CEO56vuT4jkQX+6trCGN4SbGXAHLd9mBzzdNtzaJtnEcAvvycdEgxyfSWTW5NAZVTvVaDOxZEpQ==}
+    engines: {node: '>=24.0.0'}
 
   '@inquirer/ansi@2.1.0':
     resolution: {integrity: sha512-63GU5AD9KhNbWM0jlhHoMJTEFck2upFOPxHlnCKf3xYTV3rjTUUQfodihmTnfYQzMLS29oy8lK/gA1eJgu4bhA==}
@@ -2863,12 +2858,6 @@ snapshots:
       '@commitlint/types': 21.2.3
       conventional-changelog-conventionalcommits: 10.4.1
 
-  '@commitlint/config-nx-scopes@21.2.3(nx@23.3.0)':
-    dependencies:
-      '@commitlint/types': 21.2.3
-    optionalDependencies:
-      nx: 23.3.0
-
   '@commitlint/config-validator@21.2.3':
     dependencies:
       '@commitlint/types': 21.2.3
@@ -3006,6 +2995,10 @@ snapshots:
   '@exodus/bytes@1.16.0': {}
 
   '@gar/promise-retry@1.0.3': {}
+
+  '@hoverkraft/commitlint-config@0.0.2':
+    dependencies:
+      '@commitlint/config-conventional': 21.2.4
 
   '@inquirer/ansi@2.1.0': {}
 
