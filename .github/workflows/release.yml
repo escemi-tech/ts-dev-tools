@@ -18,7 +18,7 @@ concurrency:
 
 jobs:
   prepare:
-    uses: hoverkraft-tech/ci-github-nodejs/.github/workflows/prepare-package-release.yml@98d91b1cc347efc64cd5fb20bc0ebc076acad114 # 3.1.0
+    uses: hoverkraft-tech/ci-github-nodejs/.github/workflows/prepare-package-release.yml@191d7230d57982bfc11d57f68b005f386a6d7fbf # 3.1.1
     permissions:
       actions: write
       contents: write
@@ -43,7 +43,7 @@ jobs:
 
   release:
     needs: [prepare, validate]
-    uses: hoverkraft-tech/ci-github-nodejs/.github/workflows/release.yml@98d91b1cc347efc64cd5fb20bc0ebc076acad114 # 3.1.0
+    uses: hoverkraft-tech/ci-github-nodejs/.github/workflows/release.yml@191d7230d57982bfc11d57f68b005f386a6d7fbf # 3.1.1
     permissions:
       actions: read
       contents: write
@@ -72,12 +72,12 @@ jobs:
           persist-credentials: false
 
       - id: prepare-deploy
-        uses: hoverkraft-tech/ci-github-publish/actions/deploy/jekyll@79515002f850e714d4c76f07983e6eb1ba97bea5 # 3.1.1
+        uses: hoverkraft-tech/ci-github-publish/actions/deploy/jekyll@bf24f894f60a3def62a8750f3964d05acb052c11 # 3.1.2
         with:
           pages: |
             packages/*/README.md
 
       - id: deployment
-        uses: hoverkraft-tech/ci-github-publish/actions/deploy/github-pages@79515002f850e714d4c76f07983e6eb1ba97bea5 # 3.1.1
+        uses: hoverkraft-tech/ci-github-publish/actions/deploy/github-pages@bf24f894f60a3def62a8750f3964d05acb052c11 # 3.1.2
         with:
           build-path: ${{ steps.prepare-deploy.outputs.build-path }}
