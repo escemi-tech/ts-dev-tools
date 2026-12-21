@@ -22,7 +22,6 @@ updates:
       npm-typescript-dependencies:
         patterns:
           - "typescript"
-          - "ts-node"
           - "@types/node"
       npm-react-dependencies:
         patterns:

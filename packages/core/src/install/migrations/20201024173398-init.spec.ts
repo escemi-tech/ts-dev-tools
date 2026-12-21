@@ -1,5 +1,8 @@
 import { PackageJson } from "../../services/PackageJson";
-import { PackageManagerService } from "../../services/PackageManagerService";
+import {
+  PackageManagerService,
+  PackageManagerType,
+} from "../../services/PackageManagerService";
 import {
   createProjectForTestFile,
   deleteTestProject,
@@ -48,7 +51,7 @@ describe("Migration 20201024173398-init", () => {
     it("should export the managed hooks with a package-manager-aware pre-push command", () => {
       const detectPackageManagerSpy = vi
         .spyOn(PackageManagerService, "detectPackageManager")
-        .mockReturnValue("yarn");
+        .mockReturnValue(PackageManagerType.yarn);
 
       try {
         expect(hooks[0]).toEqual({

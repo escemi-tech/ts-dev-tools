@@ -5,7 +5,7 @@ import { exec } from "./tests/cli";
 function execBin(cmd?: string) {
   return exec(
     resolvePath("./__tests__/test-project"),
-    `ts-node --files ${resolvePath("./src/bin.ts")} ${cmd || ""}`.trim(),
+    `node "${resolvePath("./dist/bin.js")}" ${cmd || ""}`.trim(),
   );
 }
 

@@ -10,18 +10,21 @@
       "cache": true
     },
     "test:unit": {
+      "dependsOn": ["build"],
       "outputs": [
         "{projectRoot}/src/**/__snapshots__"
       ],
       "cache": true
     },
     "test:e2e": {
+      "dependsOn": ["build"],
       "outputs": [
         "{projectRoot}/src/**/__snapshots__"
       ],
       "cache": true
     },
     "test:coverage": {
+      "dependsOn": ["build"],
       "outputs": [
         "{projectRoot}/coverage",
         "{projectRoot}/src/**/__snapshots__"
@@ -35,6 +38,7 @@
       "cache": true
     },
     "test": {
+      "dependsOn": ["build"],
       "cache": true,
       "outputs": [
         "{projectRoot}/src/**/__snapshots__"
