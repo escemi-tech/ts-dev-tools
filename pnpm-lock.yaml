@@ -22,8 +22,8 @@ importers:
         specifier: ^21.3.0
         version: 21.3.0(nx@23.3.0)
       '@hoverkraft/commitlint-config':
-        specifier: 0.0.2
-        version: 0.0.2
+        specifier: 0.0.3
+        version: 0.0.3
       '@types/node':
         specifier: ^26.6.12
         version: 26.6.12
@@ -338,8 +338,8 @@ packages:
     resolution: {integrity: sha512-GmzA9ckNokPypTg10pgpeHNQe7ph+iIKKmhKu3Ob9ANkswreCx7R3cKmY781K8QK3AqVL3xVh9A42JvIAbkkSA==}
     engines: {node: ^20.17.0 || >=22.9.0}
 
-  '@hoverkraft/commitlint-config@0.0.2':
-    resolution: {integrity: sha512-dMDBDpsdgu0CEO56vuT4jkQX+6trCGN4SbGXAHLd9mBzzdNtzaJtnEcAvvycdEgxyfSWTW5NAZVTvVaDOxZEpQ==}
+  '@hoverkraft/commitlint-config@0.0.3':
+    resolution: {integrity: sha512-uOkUlgLPDM1x5mtVAFhA+ksXs9LkTCRC+pH2BE8tOE9xxtfRGOY/GFqkwqlEndvl8WYNvb6LpgJCN3/LBK+dBQ==}
     engines: {node: '>=24.0.0'}
 
   '@inquirer/ansi@2.1.0':
@@ -2911,7 +2911,7 @@ snapshots:
 
   '@gar/promise-retry@1.0.3': {}
 
-  '@hoverkraft/commitlint-config@0.0.2':
+  '@hoverkraft/commitlint-config@0.0.3':
     dependencies:
       '@commitlint/config-conventional': 21.2.4
 
