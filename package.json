@@ -27,7 +27,7 @@
     "@biomejs/biome": "^2.6.11",
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-nx-scopes": "^21.3.0",
-    "@hoverkraft/commitlint-config": "0.0.2",
+    "@hoverkraft/commitlint-config": "0.0.3",
     "@types/node": "^26.6.12",
     "@vitest/coverage-v8": "^5.1.2",
     "lerna": "^10.1.3",
