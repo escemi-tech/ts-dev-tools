@@ -1,3 +1,4 @@
 # Documentation
 
-- [Releasing](development/releasing.md): maintainer setup, publication, and recovery.
+- [Workspace setup and checks](development/workspace.md)
+- [Releasing](development/releasing.md)

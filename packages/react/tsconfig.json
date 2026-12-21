@@ -7,6 +7,6 @@
   "exclude": [
     "**/*.spec*.ts",
     "./dist",
-    "vitest.config.ts"
+    "vitest.config.mts"
   ]
 }

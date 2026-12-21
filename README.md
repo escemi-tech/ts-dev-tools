@@ -44,7 +44,11 @@ Using **ts-dev-tools** you should just have to update it and you'll have all the
 
 ## Usage
 
-Vitest 5 requires Node.js >= 22.12.0.
+Use Node.js 22.22.2 or later on the 22.x line, 24.15.0 or later on the 24.x line,
+or Node.js 26 or later. Keep optional dependencies enabled so Biome and
+[TypeScript 7](https://devblogs.microsoft.com/typescript/announcing-typescript-7-0/)
+can install their native binaries. Setup preserves your project's own `tsc`
+if you already have one.
 
 ### _1_. Choose the plugin that fits with you need
 
@@ -104,47 +108,6 @@ pnpm ts-dev-tools install
 - Website: https://www.escemi.com
 - LinkedIn: [@escemi](https://www.linkedin.com/company/escemi)
 
-## 🤝 Contributing
-
-Contributions, issues and feature requests are welcome!<br />Feel free to check [issues page](https://github.com/escemi-tech/ts-dev-tools/issues). You can also take a look at the [contributing guide](CONTRIBUTING) and [Contributor Code of Conduct](CODE-OF-CONDUCT.md).
-
-### Developer setup
-
-Install the latest pnpm release, which is also selected by CI:
-
-```sh
-npm install -g pnpm
-pnpm install --frozen-lockfile
-```
-
-Dependency updates must respect the 24-hour minimum release age configured in
-`pnpm-workspace.yaml`. Commit the generated lockfile with dependency updates.
-
-### Checks
-
-```sh
-pnpm run lint
-pnpm run test
-pnpm run build
-```
-
-Or run everything in one command:
-
-```sh
-pnpm run ci
-```
-
-### Clean cache
-
-For some reason, if you need to clean cache, you can run the following commands:
-
-```sh
-# Test cache
-rm -rf node_modules/.cache/ts-dev-tools
-# NX cache
-npx nx reset
-```
-
 ## Show your support
 
 Give a ⭐️ if this project helped you!
@@ -153,7 +116,6 @@ Give a ⭐️ if this project helped you!
 
 This project is [MIT](LICENSE) licensed.
 
+## Documentation
 
-## Maintainer documentation
-
-See the [documentation index](docs/README.md) for release setup and operation.
+See the [documentation index](docs/README.md) for workspace setup, checks, and releases.

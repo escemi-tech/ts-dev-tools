@@ -1,5 +1,6 @@
 import { existsSync, readdirSync, unlinkSync } from "node:fs";
 import { resolve } from "node:path";
+import { pathToFileURL } from "node:url";
 import { PackageJson } from "../services/PackageJson";
 import {
   type AppliedManagedGitHook,
@@ -38,7 +39,7 @@ export class MigrationsService {
     try {
       for (const migration of migrations) {
         const migrationModule = (await import(
-          migration.path
+          pathToFileURL(migration.path).href
         )) as MigrationModule;
 
         HooksService.consolidateManagedGitHooks(

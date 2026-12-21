@@ -3,19 +3,9 @@ import { FileService } from "./FileService";
 import { PackageJsonMerge } from "./PackageJsonMerge";
 
 export type JsonArray =
-  | boolean[]
-  | number[]
-  | string[]
-  | JsonFileData[]
-  | Date[];
+  boolean[] | number[] | string[] | JsonFileData[] | Date[];
 export type AnyJson =
-  | boolean
-  | number
-  | string
-  | JsonFileData
-  | Date
-  | JsonArray
-  | JsonArray[];
+  boolean | number | string | JsonFileData | Date | JsonArray | JsonArray[];
 
 export type JsonFileData = {
   [key: string]: AnyJson | undefined;

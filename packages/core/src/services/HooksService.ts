@@ -1,8 +1,7 @@
 import { GitService } from "./GitService";
 
 export type ManagedGitHookCommand =
-  | string
-  | ((absoluteProjectDir: string) => string);
+  string | ((absoluteProjectDir: string) => string);
 
 export type ManagedGitHook = {
   name: string;

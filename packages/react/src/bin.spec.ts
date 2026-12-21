@@ -21,7 +21,7 @@ describe("React CLI", () => {
       .mockImplementation(() => undefined);
     process.argv = ["node", "ts-dev-tools", "--help"];
 
-    await import("./bin");
+    await import("./bin.js");
 
     expect(consoleInfo).toHaveBeenCalledWith(
       expect.stringContaining("ts-dev-tools install"),
@@ -36,7 +36,7 @@ describe("React CLI", () => {
     const missingDirectory = `missing-install-target-${randomUUID()}`;
     process.argv = ["node", "ts-dev-tools", "install", missingDirectory];
 
-    await import("./bin");
+    await import("./bin.js");
 
     await vi.waitFor(() => {
       expect(consoleError).toHaveBeenCalledWith(
