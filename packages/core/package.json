@@ -1,6 +1,6 @@
 {
   "name": "@ts-dev-tools/core",
-  "version": "1.14.4",
+  "version": "2.0.0",
   "description": "TS dev tools Core",
   "keywords": [
     "linter",

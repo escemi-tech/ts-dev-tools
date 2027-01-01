@@ -1,6 +1,6 @@
 {
   "name": "@ts-dev-tools/react",
-  "version": "1.12.4",
+  "version": "2.0.0",
   "description": "TS dev tools for React",
   "keywords": [
     "linter",
